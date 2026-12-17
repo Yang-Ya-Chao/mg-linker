@@ -1,0 +1,49 @@
+--- Log Capture Start: 20261217_234108 ---
+12-15 07:50:00.449 D/WidgetUpdateWorker: Worker was stopped, exiting early
+12-15 07:50:00.477 D/WidgetUpdateWorker: Found active widgets, starting data fetch...
+12-15 07:50:01.747 E/MG_NET_LOG: ┌────── HTTP Request Failed (0ms) ──────
+12-15 07:50:01.748 E/MG_NET_LOG: │ URL: https://mp.ebanma.com/app-mp/user/1.0/bluetoothAndDigitalKeys
+12-15 07:50:01.748 E/MG_NET_LOG: │ Method: POST
+12-15 07:50:01.748 E/MG_NET_LOG: │ Header: app-type: roewe
+12-15 07:50:01.749 E/MG_NET_LOG: │ Header: timestamp: 1797292201747
+12-15 07:50:01.749 E/MG_NET_LOG: │ Header: sign: L4Ltn0dQS2Rn/GewSE1F0AfITL8h2g9dvkz/eaYmyUs=
+12-15 07:50:01.749 E/MG_NET_LOG: │ Params: data={"userId":"10000007527099","appId":"Roewe","brandCode":"1","nonce":"97996FC10D30F5F48303177979BB28EC","timestamp":"1797292148085","token":"033b200c53cc45c095aa24c9e9911393-prod_SAIC"}
+12-15 07:50:01.749 E/MG_NET_LOG: ├────── Exception ──────
+12-15 07:50:01.749 E/MG_NET_LOG: │ ❌ 异常: Canceled
+12-15 07:50:01.750 E/MG_NET_LOG: └──────────────────────────────────────────────────
+12-15 07:50:11.899 E/MG_NET_LOG: ┌────── HTTP Request Failed (0ms) ──────
+12-15 07:50:11.899 E/MG_NET_LOG: │ URL: https://mp.ebanma.com/app-mp/user/1.0/bluetoothAndDigitalKeys
+12-15 07:50:11.900 E/MG_NET_LOG: │ Method: POST
+12-15 07:50:11.900 E/MG_NET_LOG: │ Header: app-type: roewe
+12-15 07:50:11.900 E/MG_NET_LOG: │ Header: timestamp: 1797292211898
+12-15 07:50:11.901 E/MG_NET_LOG: │ Header: sign: ekBxfE8AVQLBatKkSMibX/b5eGZzY50G13cQERF5Tts=
+12-15 07:50:11.901 E/MG_NET_LOG: │ Params: data={"userId":"10000007527099","appId":"Roewe","brandCode":"1","nonce":"BE14FDB0AED4089AF69182760AA01C16","timestamp":"1797292148362","token":"033b200c53cc45c095aa24c9e9911393-prod_SAIC"}
+12-15 07:50:11.901 E/MG_NET_LOG: ├────── Exception ──────
+12-15 07:50:11.902 E/MG_NET_LOG: │ ❌ 异常: Canceled
+12-15 07:50:11.902 E/MG_NET_LOG: └──────────────────────────────────────────────────
+12-15 07:50:22.032 E/MG_NET_LOG: ┌────── HTTP Request Failed (0ms) ──────
+12-15 07:50:22.033 E/MG_NET_LOG: │ URL: https://mp.ebanma.com/app-mp/vp/1.2/getVehicleStatus
+12-15 07:50:22.034 E/MG_NET_LOG: │ Method: POST
+12-15 07:50:22.035 E/MG_NET_LOG: │ Header: app-type: roewe
+12-15 07:50:22.035 E/MG_NET_LOG: │ Header: timestamp: 1797292222031
+12-15 07:50:22.036 E/MG_NET_LOG: │ Header: sign: N7sOgKmlbZcmWg/ubHfCok5o/qffVMg+xJ4QR+cNj0o=
+12-15 07:50:22.037 E/MG_NET_LOG: │ Params: data={"vin":"LSKW94390NG099885","appId":"Roewe","brandCode":"1","nonce":"98A22060B531AE7DC9B9BBBC3EBC0E64","timestamp":"1797292161250","token":"033b200c53cc45c095aa24c9e9911393-prod_SAIC"}
+12-15 07:50:22.037 E/MG_NET_LOG: ├────── Exception ──────
+12-15 07:50:22.037 E/MG_NET_LOG: │ ❌ 异常: Canceled
+12-15 07:50:22.037 E/MG_NET_LOG: └──────────────────────────────────────────────────
+12-15 07:50:32.385 D/MG_NET_LOG: ┌────── HTTP Request & Response (200 / 187ms) ──────
+12-15 07:50:32.386 D/MG_NET_LOG: │ URL: https://mp.ebanma.com/app-mp/vp/1.2/getVehicleStatus
+12-15 07:50:32.386 D/MG_NET_LOG: │ Method: POST
+12-15 07:50:32.386 D/MG_NET_LOG: │ Header: app-type: roewe
+12-15 07:50:32.387 D/MG_NET_LOG: │ Header: timestamp: 1797292232197
+12-15 07:50:32.387 D/MG_NET_LOG: │ Header: sign: gCiO7yGA/nG+eC6kcgYOcNnSyzfgwudh3ZVDiqYtJC4=
+12-15 07:50:32.387 D/MG_NET_LOG: │ Params: data={"vin":"LSKW94390NG099885","appId":"Roewe","brandCode":"1","nonce":"FDDA1EC3560914FC829A91816CC4279F","timestamp":"1797292200478","token":"033b200c53cc45c095aa24c9e9911393-prod_SAIC"}
+12-15 07:50:32.388 D/MG_NET_LOG: ├────── Response Result ──────
+12-15 07:50:32.388 D/MG_NET_LOG: │ Result: {"req_id":"1a276f71068259cca47","err_resp":{"msg":"请求失败，请重试","code":"14106","desc":"请求失败，请重试"}}
+12-15 07:50:32.389 D/MG_NET_LOG: └──────────────────────────────────────────────────
+12-15 07:50:32.390 D/WidgetUpdateWorker: 开始获取地址
+12-15 07:50:32.391 D/WidgetUpdateWorker: Data fetch complete. Success: true, Address: null
+12-15 07:50:32.392 D/WidgetUpdateWorker: Starting update loop for 1 widget types
+12-15 07:50:32.392 D/MGWidget: updateWidgetSynchronously called for ID: 1153
+12-17 23:38:04.297 D/IslandWindowManager: 灵动岛已存在，无需重复添加
+12-17 23:40:17.268 D/IslandWindowManager: 灵动岛已存在，无需重复添加
