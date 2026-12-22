@@ -1,0 +1,27 @@
+--- Log Capture Start: 20261222_224340 ---
+12-22 22:43:24.021 D/MGWidget: onReceive called with action: com.my.mg.ACTION_REFRESH
+12-22 22:43:24.045 D/WidgetUpdateWorker: Found active widgets, starting data fetch...
+12-22 22:43:24.107 D/MG_NET_LOG: ┌────── HTTP Request & Response (200 / 56ms) ──────
+12-22 22:43:24.110 D/MG_NET_LOG: │ URL: https://mp.ebanma.com/app-mp/vp/1.2/requestVehicleStatus
+12-22 22:43:24.111 D/MG_NET_LOG: │ Method: POST
+12-22 22:43:24.112 D/MG_NET_LOG: │ Header: app-type: mgapp
+12-22 22:43:24.113 D/MG_NET_LOG: │ Header: timestamp: 1797950604048
+12-22 22:43:24.114 D/MG_NET_LOG: │ Header: sign: mv_bxCJMDmGRMsvzDtdlFLyh6LM3jqsHVSMunYC1RSU
+12-22 22:43:24.114 D/MG_NET_LOG: │ Params: data={"vin":"LSJWJ4W95RZ188297","appId":"MG","brandCode":"2","nonce":"85EDEBBAA5641FDB9C1C113F6EC5F8E1","timestamp":"1797950604047","token":"c6c68355cae44c85bf010d942e6b73f8-prod_SAIC"}
+12-22 22:43:24.115 D/MG_NET_LOG: ├────── Response Result ──────
+12-22 22:43:24.117 D/MG_NET_LOG: │ Result: {"req_id":"1a29e35033c5217c747","err_resp":{"msg":"登录态失效，请重新登录","code":"14101","desc":"登录态失效，请重新登录"}}
+12-22 22:43:24.118 D/MG_NET_LOG: └──────────────────────────────────────────────────
+12-22 22:43:27.199 D/MG_NET_LOG: ┌────── HTTP Request & Response (200 / 65ms) ──────
+12-22 22:43:27.201 D/MG_NET_LOG: │ URL: https://mp.ebanma.com/app-mp/vp/1.2/getVehicleStatus
+12-22 22:43:27.202 D/MG_NET_LOG: │ Method: POST
+12-22 22:43:27.202 D/MG_NET_LOG: │ Header: app-type: mgapp
+12-22 22:43:27.203 D/MG_NET_LOG: │ Header: timestamp: 1797950607132
+12-22 22:43:27.203 D/MG_NET_LOG: │ Header: sign: vzL2a7sjvuSPOo7GyLDpvRph9qnUI26SO0Bm1RBz4AQ=
+12-22 22:43:27.204 D/MG_NET_LOG: │ Params: data={"vin":"LSJWJ4W95RZ188297","appId":"MG","brandCode":"2","nonce":"AE4878F15A7E455FEE4C7381C889DB1D","timestamp":"1797950607128","token":"c6c68355cae44c85bf010d942e6b73f8-prod_SAIC"}
+12-22 22:43:27.204 D/MG_NET_LOG: ├────── Response Result ──────
+12-22 22:43:27.205 D/MG_NET_LOG: │ Result: {"req_id":"1a29e350f485b6b7e77","err_resp":{"msg":"登录态失效，请重新登录","code":"14101","desc":"登录态失效，请重新登录"}}
+12-22 22:43:27.206 D/MG_NET_LOG: └──────────────────────────────────────────────────
+12-22 22:43:27.208 D/WidgetUpdateWorker: 开始获取地址
+12-22 22:43:27.208 D/WidgetUpdateWorker: Data fetch complete. Success: true, Address: null
+12-22 22:43:27.209 D/WidgetUpdateWorker: Starting update loop for 1 widget types
+12-22 22:43:27.211 D/MGWidget: updateWidgetSynchronously called for ID: 46
