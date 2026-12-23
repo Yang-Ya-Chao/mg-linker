@@ -1,0 +1,69 @@
+--- Log Capture Start: 20261223_223235 ---
+12-23 22:21:35.996 D/MGWidget: onReceive called with action: android.appwidget.action.APPWIDGET_DELETED
+12-23 22:21:36.012 D/MGWidget: onReceive called with action: android.appwidget.action.APPWIDGET_DISABLED
+12-23 22:22:00.023 D/MG_NET_LOG: ┌────── HTTP Request & Response (200 / 211ms) ──────
+12-23 22:22:00.025 D/MG_NET_LOG: │ URL: https://mp.ebanma.com/app-mp/user/1.0/bluetoothAndDigitalKeys
+12-23 22:22:00.025 D/MG_NET_LOG: │ Method: POST
+12-23 22:22:00.025 D/MG_NET_LOG: │ Header: app-type: mgapp
+12-23 22:22:00.026 D/MG_NET_LOG: │ Header: timestamp: 1798035719802
+12-23 22:22:00.026 D/MG_NET_LOG: │ Header: sign: PQpcbyCI1Ei4Aarz92ApYeVCoGD+wBAeKqKH/9rL12E=
+12-23 22:22:00.028 D/MG_NET_LOG: │ Params: data={"userId":"15100004430272","appId":"MG","brandCode":"2","nonce":"BA75AC4863C41E48DC7C976AFB3710D5","timestamp":"1798035719793","token":"6a027267e1c84660b8188824ec3f7a87-prod_SAIC"}
+12-23 22:22:00.028 D/MG_NET_LOG: ├────── Response Result ──────
+12-23 22:22:00.029 D/MG_NET_LOG: │ Result: {"req_id":"1a2a347ca39e8885541","data":{"digital_key_list":[{"max_offline_times":null,"update_date":1794624045000,"grant_time":null,"activition_time":1794624003000,"device_id":"a3966d112abcb4005fb20774a3dd0f3e","personalized":null,"card_switch":null,"relation":"1","kr_id":"54473239343434306F49C29EBC5A4CCD","valid_end_time":null,"app_id":null,"offline_times":5,"power_scope":null,"vin":"LSJEB4094TG294440","id":451068,"bluetooth_sn":"30313236393039413032333231313539FFFFFFFF","create_date":1794194197000,"brand_code":"2","device_type":"2211133C","icce_card_status":"0","number_of_share":3,"is_valid":0,"bluetooth_mac":"F86FDEBA523C","owner_digital_key_id":null,"delete_type":null,"usher_status":false,"user_name":null,"user_id":15100004430272,"grant_key_status":null,"sub_status":null,"grant_info_id":null,"is_auto_lock":false,"create_by":1,"is_auto_unlock":false,"valid_begin_time":null,"activation_notice":null,"user_account":"18907247918","owner_user_id":null,"digital_key_type":"owner","share_url":null,"validity":null,"download_status":"1","device_brand":"Xiaomi","last_update_by":1,"dk_server_sp":"uaes","status":"1"}],"bluetooth_key_list":[{"license_no":"鄂ACC0725","secret_key":"4230192559132520","key_end_time":1802142997000,"mobile":null,"key_start_time":1794194197000,"if_remote_control_park":false,"key_privilege":null,"user_name":null,"is_enable":true,"real_name":null,"key_reference":31008423,"owner_name":null,"owner_mobile":"18907247918","enable":true,"tbox_mac":"CC1671AB7878","vin":"LSJEB4094TG294440","aes_key":"8677759540796143","status":3}]}}
+12-23 22:22:00.029 D/MG_NET_LOG: └──────────────────────────────────────────────────
+12-23 22:22:00.151 D/MGWidget: onReceive called with action: android.appwidget.action.APPWIDGET_ENABLED
+12-23 22:22:00.155 D/MGWidget: onUpdate called for IDs: 18
+12-23 22:22:00.155 D/MGWidget: onReceive called with action: android.appwidget.action.APPWIDGET_UPDATE
+12-23 22:22:00.176 D/WidgetUpdateWorker: Found active widgets, starting data fetch...
+12-23 22:22:00.196 D/MGWidget: onAppWidgetOptionsChanged for ID: 18
+12-23 22:22:00.218 D/MGWidget: onReceive called with action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+12-23 22:22:01.278 D/MG_NET_LOG: ┌────── HTTP Request & Response (200 / 1099ms) ──────
+12-23 22:22:01.278 D/MG_NET_LOG: │ URL: https://mp.ebanma.com/app-mp/vp/1.2/getVehicleStatus
+12-23 22:22:01.278 D/MG_NET_LOG: │ Method: POST
+12-23 22:22:01.279 D/MG_NET_LOG: │ Header: app-type: mgapp
+12-23 22:22:01.279 D/MG_NET_LOG: │ Header: timestamp: 1798035720177
+12-23 22:22:01.279 D/MG_NET_LOG: │ Header: sign: wK4h5vQSPhZM8P7H3MJvIHbx0yW8JuNdJ0uxjf+c/Uc=
+12-23 22:22:01.279 D/MG_NET_LOG: │ Params: data={"vin":"LSJEB4094TG294440","appId":"MG","brandCode":"2","nonce":"EFFB6B0877ED859C93A5307FA3E66D8C","timestamp":"1798035720177","token":"6a027267e1c84660b8188824ec3f7a87-prod_SAIC"}
+12-23 22:22:01.279 D/MG_NET_LOG: ├────── Response Result ──────
+12-23 22:22:01.279 D/MG_NET_LOG: │ Result(Part 1): {"req_id":"1a2a347cb3e133b0dc5","data":{"vehicle_position":{"satellites":5,"altitude":37,"latitude":"30.565602","gps_status":3,"update_time":1797985950000,"gps_time":1798019989000,"hdop":13,"longitude":"114.206564"},"vehicle_security":{"position_authorization_status":true,"privacy_status":true},"vehicle_alerts":[],"vehicle_value":{"local_sec_row_r_seat_vent_lvl":null,"climate_on_off_status":0,"steer_heat_level":0,"pwr_lftgt_pos":0,"inst_fuel_consumption":null,"rear_right_tyre_pressure":248,"tbox_internal_battery":null,"veh_elec_rng_dsp_cmd":0,"charge_door_position_status":0,"battery_pack_fault_status":null,"local_sec_row_l_seat_vent_lvl":null,"veh_bms_pack_soc_dsp_v":0,"battery_lattice_number":4,"driving_range":0,"battery_pack_range":289,"power_mode":0,"engine_status":0,"exterior_temperature":0,"rmt_rr_seat_heat_flr_rsn":null,"localfront_left_seat_heat_level":0,"fuel_level_prc":0,"interior_pm25":0,"local_sec_row_l_seat_heat_lvl":null,"odometer":311,"rmt_seat_vent_flr_rsn":0,"rmt_fr_seat_heat_flr_rsn":0,"inspect_status":null,"remote_steer_heat_level":0,"last_key_seen":0,"rmt_a_c_abot_rsn":0,"wheel_tyre_monitor_status":0,"vehicle_battery":1260,"chrgng_rmnng_time_v":null,"exterior_pm25":0,"front_left_tyre_pressure":248,"charge_status":1009,"speed":0,"localfront_right_seat_vent_level":0,"front_right_tyre_pressure":252,"vehicle_battery_dev":2,"battery_pack_prc":679,"interior_temperature_v":null,"local_sec_row_r_seat_heat_lvl":null,"steer_heat_failure_reason":0,"target_temperature":null,"clstr_elec_rng_to_eptv":0,"fuel_range":0,"current_journey_id":74,"pwr_lftgt_pos_v":0,"interior_temperature":20,"localfront_right_seat_heat_level":0,"heading":0,"battery_alarm_value":[50,200,500],"update_time":1798034692000,"remote_climate_status":0,"fota_status":0,"bms_charge_status":null,"current_journey_distance":0,"vehicle_alarm_status":2,"veh_intlgnt_scene_md":0,"rear_left_tyre_pressure":252,"vehicle_battery_prc":888,"battery_type":0,"monitor_status":null,"fuel_level_disp":0,"localfront_left_seat_vent_level":0,"chrgng_rmnng_time":1023},"update_time":1798034692000,"vehicle_state":{"gnss_ant_connected":false,"door":false,"second_row_left_seat_heat":false,"rear_right_door":false,"second_row_right_seat_vent":false,"dipped_beam":false,"vehicle_battery_connected":true,"driver_window":false,"clstr_range":true,"seat_heat":false,"driver_door":false,"lock":true,"right_seat_heat":false,"feed":false,"horn":false,"air_clean":false,"light":false,"bonnet":false,"bat_low":null,"inspect":null,"steer_heat":false,"side_light":false,"gsm_ant_connected":false,"second_row_left_seat_vent":false,"battery_pack":true,"combination_control":false,"engine":false,"seat_vent":false,"left_seat_vent":false,"second_row_right_seat_heat":false,"power":false,"boot":false,"power_protection":false,"charge":false,"passenger_door":false,"can_bus":true,"update_time":1798034692000,"monitor":null,"climate":false,"right_seat_vent":false,"left_seat_heat":false,"rear_right_window":false,"sunroof":false,"passeng
+12-23 22:22:01.279 D/MG_NET_LOG: │ Result(Part 2): er_window":true,"rear_left_door":false,"window":true,"rear_left_window":false,"main_beam":false}}}
+12-23 22:22:01.280 D/MG_NET_LOG: └──────────────────────────────────────────────────
+12-23 22:22:01.281 D/WidgetUpdateWorker: 开始获取地址
+12-23 22:22:01.281 D/WidgetUpdateWorker: 高德地址：湖北省武汉市汉阳区江汉二桥街道汉阳大道689号
+12-23 22:22:01.281 D/WidgetUpdateWorker: Data fetch complete. Success: true, Address: 湖北省武汉市汉阳区江汉二桥街道汉阳大道689号
+12-23 22:22:01.281 D/WidgetUpdateWorker: Starting update loop for 1 widget types
+12-23 22:22:01.282 D/MGWidget: updateWidgetSynchronously called for ID: 18
+12-23 22:22:07.642 D/MGWidget: onReceive called with action: ACTION_WIDGET_FLIP
+12-23 22:22:08.258 D/MGWidget: onReceive called with action: ACTION_WIDGET_FLIP
+12-23 22:22:09.694 D/MGWidget: onReceive called with action: com.my.mg.ACTION_REFRESH
+12-23 22:22:09.746 D/WidgetUpdateWorker: Found active widgets, starting data fetch...
+12-23 22:22:09.854 D/MG_NET_LOG: ┌────── HTTP Request & Response (200 / 98ms) ──────
+12-23 22:22:09.857 D/MG_NET_LOG: │ URL: https://mp.ebanma.com/app-mp/vp/1.2/requestVehicleStatus
+12-23 22:22:09.857 D/MG_NET_LOG: │ Method: POST
+12-23 22:22:09.857 D/MG_NET_LOG: │ Header: app-type: mgapp
+12-23 22:22:09.858 D/MG_NET_LOG: │ Header: timestamp: 1798035729753
+12-23 22:22:09.858 D/MG_NET_LOG: │ Header: sign: L4u_U9m53T6BVYJgryNXe6osNaUzldPmkzfLNpNER78
+12-23 22:22:09.859 D/MG_NET_LOG: │ Params: data={"vin":"LSJEB4094TG294440","appId":"MG","brandCode":"2","nonce":"2348CEBC90258E75FB0911653E35102C","timestamp":"1798035729748","token":"6a027267e1c84660b8188824ec3f7a87-prod_SAIC"}
+12-23 22:22:09.859 D/MG_NET_LOG: ├────── Response Result ──────
+12-23 22:22:09.859 D/MG_NET_LOG: │ Result: {"req_id":"1a2a347f0b4446bd4cf","data":null}
+12-23 22:22:09.860 D/MG_NET_LOG: └──────────────────────────────────────────────────
+12-23 22:22:13.230 D/MG_NET_LOG: ┌────── HTTP Request & Response (200 / 354ms) ──────
+12-23 22:22:13.233 D/MG_NET_LOG: │ URL: https://mp.ebanma.com/app-mp/vp/1.2/getVehicleStatus
+12-23 22:22:13.234 D/MG_NET_LOG: │ Method: POST
+12-23 22:22:13.234 D/MG_NET_LOG: │ Header: app-type: mgapp
+12-23 22:22:13.235 D/MG_NET_LOG: │ Header: timestamp: 1798035732873
+12-23 22:22:13.236 D/MG_NET_LOG: │ Header: sign: PLV9j+cuIGc5YnkQ4ooQlzcyKHhEQuBVgPyOiONa5xk=
+12-23 22:22:13.236 D/MG_NET_LOG: │ Params: data={"vin":"LSJEB4094TG294440","appId":"MG","brandCode":"2","nonce":"39BD5A1A09A700B3DD45A5D37229990C","timestamp":"1798035732865","token":"6a027267e1c84660b8188824ec3f7a87-prod_SAIC"}
+12-23 22:22:13.237 D/MG_NET_LOG: ├────── Response Result ──────
+12-23 22:22:13.237 D/MG_NET_LOG: │ Result(Part 1): {"req_id":"1a2a347fcdc3f8fa049","data":{"vehicle_position":{"satellites":5,"altitude":37,"latitude":"30.565602","gps_status":3,"update_time":1797985950000,"gps_time":1798019989000,"hdop":13,"longitude":"114.206564"},"vehicle_security":{"position_authorization_status":true,"privacy_status":true},"vehicle_alerts":[],"vehicle_value":{"local_sec_row_r_seat_vent_lvl":null,"climate_on_off_status":0,"steer_heat_level":0,"pwr_lftgt_pos":0,"rear_right_tyre_pressure":248,"inst_fuel_consumption":null,"veh_elec_rng_dsp_cmd":0,"charge_door_position_status":0,"battery_pack_fault_status":null,"tbox_internal_battery":null,"local_sec_row_l_seat_vent_lvl":null,"veh_bms_pack_soc_dsp_v":0,"battery_lattice_number":4,"driving_range":0,"battery_pack_range":289,"power_mode":0,"engine_status":0,"exterior_temperature":0,"rmt_rr_seat_heat_flr_rsn":null,"localfront_left_seat_heat_level":0,"fuel_level_prc":0,"interior_pm25":0,"local_sec_row_l_seat_heat_lvl":null,"odometer":311,"rmt_seat_vent_flr_rsn":0,"rmt_fr_seat_heat_flr_rsn":0,"inspect_status":null,"remote_steer_heat_level":0,"last_key_seen":0,"rmt_a_c_abot_rsn":0,"wheel_tyre_monitor_status":0,"vehicle_battery":1260,"chrgng_rmnng_time_v":null,"exterior_pm25":0,"front_left_tyre_pressure":248,"charge_status":1009,"localfront_right_seat_vent_level":0,"speed":0,"vehicle_battery_dev":2,"front_right_tyre_pressure":252,"battery_pack_prc":679,"interior_temperature_v":null,"steer_heat_failure_reason":0,"local_sec_row_r_seat_heat_lvl":null,"target_temperature":null,"clstr_elec_rng_to_eptv":0,"fuel_range":0,"current_journey_id":74,"pwr_lftgt_pos_v":0,"interior_temperature":20,"localfront_right_seat_heat_level":0,"heading":0,"battery_alarm_value":[50,200,500],"update_time":1798034692000,"remote_climate_status":0,"fota_status":0,"bms_charge_status":null,"current_journey_distance":0,"vehicle_alarm_status":2,"veh_intlgnt_scene_md":0,"rear_left_tyre_pressure":252,"vehicle_battery_prc":888,"monitor_status":null,"fuel_level_disp":0,"battery_type":0,"localfront_left_seat_vent_level":0,"chrgng_rmnng_time":1023},"update_time":1798034692000,"vehicle_state":{"gnss_ant_connected":false,"door":false,"second_row_left_seat_heat":false,"rear_right_door":false,"second_row_right_seat_vent":false,"dipped_beam":false,"vehicle_battery_connected":true,"driver_window":false,"clstr_range":true,"seat_heat":false,"driver_door":false,"lock":true,"right_seat_heat":false,"feed":false,"horn":false,"air_clean":false,"light":false,"bonnet":false,"inspect":null,"bat_low":null,"steer_heat":false,"side_light":false,"gsm_ant_connected":false,"second_row_left_seat_vent":false,"battery_pack":true,"combination_control":false,"engine":false,"seat_vent":false,"left_seat_vent":false,"second_row_right_seat_heat":false,"power":false,"boot":false,"power_protection":false,"charge":false,"passenger_door":false,"can_bus":true,"update_time":1798034692000,"monitor":null,"climate":false,"right_seat_vent":false,"left_seat_heat":false,"rear_right_window":false,"sunroof":false,"passeng
+12-23 22:22:13.238 D/MG_NET_LOG: │ Result(Part 2): er_window":true,"rear_left_door":false,"window":true,"rear_left_window":false,"main_beam":false}}}
+12-23 22:22:13.238 D/MG_NET_LOG: └──────────────────────────────────────────────────
+12-23 22:22:13.247 D/WidgetUpdateWorker: 开始获取地址
+12-23 22:22:13.248 D/WidgetUpdateWorker: 高德地址：湖北省武汉市汉阳区江汉二桥街道汉阳大道689号
+12-23 22:22:13.248 D/WidgetUpdateWorker: Data fetch complete. Success: true, Address: 湖北省武汉市汉阳区江汉二桥街道汉阳大道689号
+12-23 22:22:13.249 D/WidgetUpdateWorker: Starting update loop for 1 widget types
+12-23 22:22:13.250 D/MGWidget: updateWidgetSynchronously called for ID: 18
+12-23 22:22:22.114 D/MGWidget: onReceive called with action: ACTION_WIDGET_FLIP
+12-23 22:22:22.702 D/MGWidget: onReceive called with action: ACTION_WIDGET_FLIP
+12-23 22:22:23.078 D/MGWidget: onReceive called with action: ACTION_WIDGET_FLIP
+12-23 22:22:23.441 D/MGWidget: onReceive called with action: ACTION_WIDGET_FLIP
